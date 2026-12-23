@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
-
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-2">
@@ -31,8 +30,8 @@ export default function DatenschutzPage() {
         <div className="space-y-8 font-light leading-relaxed text-foreground/85">
           <p>
             Der Schutz Ihrer persönlichen Daten ist uns ein besonderes Anliegen. Wir verarbeiten
-            Ihre Daten daher ausschließlich auf Grundlage der gesetzlichen Bestimmungen (DSGVO,
-            TKG 2003).
+            Ihre Daten daher ausschließlich auf Grundlage der gesetzlichen Bestimmungen (DSGVO, TKG
+            2003).
           </p>
 
           <Section title="Verantwortliche">
@@ -40,7 +39,13 @@ export default function DatenschutzPage() {
             <p>Fichtegasse 7</p>
             <p>1010 Wien</p>
             <p>
-              E-Mail: <a href="mailto:office@paulavenc.at" className="text-foreground transition hover:text-rose">office@paulavenc.at</a>
+              E-Mail:{" "}
+              <a
+                href="mailto:office@paulavenc.at"
+                className="text-foreground transition hover:text-rose"
+              >
+                office@paulavenc.at
+              </a>
             </p>
           </Section>
 
@@ -73,24 +78,24 @@ export default function DatenschutzPage() {
               Zweck der Einbettung ist die aktuelle Darstellung unserer Leistungen und Preise sowie
               die einfache Terminbuchung (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).
               Einstellungen zu Cookies können Sie im eingebetteten Menü unter
-              &bdquo;Cookie-Einstellungen&ldquo; vornehmen. Es gelten die Datenschutzbestimmungen von
-              Treatwell.
+              &bdquo;Cookie-Einstellungen&ldquo; vornehmen. Es gelten die Datenschutzbestimmungen
+              von Treatwell.
             </p>
           </Section>
 
           <Section title="Cookies">
             <p>
               Unsere Website selbst verwendet nur technisch notwendige Cookies, um die Funktion der
-              Seite sicherzustellen. Das eingebettete Treatwell-Menü kann eigene Cookies setzen (siehe
-              oben).
+              Seite sicherzustellen. Das eingebettete Treatwell-Menü kann eigene Cookies setzen
+              (siehe oben).
             </p>
           </Section>
 
           <Section title="Server-Logfiles">
             <p>
               Der Provider der Website erhebt und speichert automatisch Informationen (z.B.
-              IP-Adresse, Browsertyp, Uhrzeit), die Ihr Browser automatisch übermittelt. Diese
-              Daten sind nicht bestimmten Personen zuordenbar.
+              IP-Adresse, Browsertyp, Uhrzeit), die Ihr Browser automatisch übermittelt. Diese Daten
+              sind nicht bestimmten Personen zuordenbar.
             </p>
           </Section>
 
