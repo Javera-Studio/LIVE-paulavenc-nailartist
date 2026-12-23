@@ -1,31 +1,42 @@
 # Migration Vercel -> Cloudflare Pages (paulavenc.at)
 
-Stand: 23.12.2026. Vorbereitet im Branch `static-export-cloudflare` (nur lokal). Live laeuft unveraendert auf Vercel.
+Stand: 24.12.2026. Branch `static-export-cloudflare`. Live läuft unverändert auf Vercel.
+Hauptadresse laut Vorgabe: **https://paulavenc.at** (bisher leitet der Apex auf www; das dreht sich um).
 
-## Vorab
-- [ ] Zustimmung von Paula (Hosting-, DNS- und ggf. Datenschutztext-Aenderung)
-- [ ] Cloudflare-Konto auf Paulas Namen, Zugang zu IONOS
-- [ ] Vercel: keine nur im Dashboard gesetzten Redirects, Env-Variablen, Analytics (NICHT VERIFIZIERT)
+## Projekt
+Vite + React, beim Build vorgerendert (SSG). Kein Backend, keine Umgebungsvariablen.
+`npm ci && npm run build` -> `dist/`, Node 22 (`.nvmrc`). Header: `public/_headers` (gleich `vercel.json`).
 
-## Ausgangszustand HTTP (23.12.2026)
-| Aufruf | Antwort |
-|---|---|
-| http://paulavenc.at | 308 -> https://paulavenc.at |
-| https://paulavenc.at (+ Pfad) | 307 -> https://www.paulavenc.at (+ Pfad), HSTS max-age=63072000 |
-| http://www.paulavenc.at | 308 -> https |
-| https://www.paulavenc.at | 200, Header wie in vercel.json |
+## Testumgebung (JAVERA-Konto, Direct Upload)
+Keine Git-Integration: so bleibt das Repository frei für das Kundenkonto.
 
-Unbekannte Pfade (auch /robots.txt, /sitemap.xml) liefern die SPA mit 200; bei Pages genauso (kein 404.html).
-Lokaler Build von main erzeugt dieselben JS/CSS-Dateinamen wie live.
+    npx wrangler login
+    npx wrangler whoami                      # richtiges Konto prüfen
+    npx wrangler pages project create paulavenc-test --production-branch main
+    npm ci && npm run build
+    npx wrangler pages deploy dist --project-name paulavenc-test --branch preview
 
-## DNS-Ausgangszustand (oeffentliche Abfrage; zusaetzlich IONOS-Export sichern!)
+Nur die pages.dev-Adresse verwenden, keine Custom Domain. Previews tragen `X-Robots-Tag: noindex`.
+
+## Übergabe ins Kundenkonto
+1. GitHub-Konto für Paula (eigene E-Mail, 2FA).
+2. Cloudflare-Konto für Paula (eigene E-Mail, 2FA); JAVERA bei Bedarf als Mitglied einladen.
+3. Repository an Paulas Konto übertragen (Settings -> Transfer). Vorher: Vercel-Verbindung beachten; die
+   Übertragung kann die Vercel-Deployments unterbrechen. Alternative ohne Risiko bis zum Umzug: unabhängige
+   Kopie (`git clone --mirror`, `git push --mirror` in ein neues, privates Repo). Ein Fork ist nicht nötig.
+4. Im Kundenkonto: Workers & Pages -> Pages -> Connect to Git; Production branch `main`, Preset Vite,
+   Build `npm run build`, Output `dist`, keine Variablen, Web Analytics aus. (Ein Direct-Upload-Projekt
+   lässt sich nicht nachträglich auf Git umstellen, deshalb neu anlegen.)
+5. Vergleich Test/Kunde: gleicher Commit, gleiche Asset-Dateinamen im HTML, `curl -I` auf /, /impressum,
+   /gibtsnicht (404) und eine JS-Datei; Sichtprüfung Desktop und Handy.
+
+## DNS-Ausgangszustand (öffentliche Abfrage 23.12.2026)
 | Name | Typ | Wert |
 |---|---|---|
 | @ | NS | ns1077.ui-dns.de, ns1034.ui-dns.com, ns1069.ui-dns.org, ns1022.ui-dns.biz |
 | @ | A | 216.198.79.1 (Vercel) |
 | www | CNAME | df97b6f464656744.vercel-dns-017.com |
-| @ | MX 10 | mx00.ionos.de |
-| @ | MX 10 | mx01.ionos.de |
+| @ | MX 10 | mx00.ionos.de / mx01.ionos.de |
 | @ | TXT | v=spf1 include:_spf-eu.ionos.com ~all |
 | _dmarc | CNAME | dmarc.ionos.de (v=DMARC1; p=none;) |
 | s1-ionos._domainkey | CNAME | s1.dkim.ionos.com |
@@ -33,41 +44,35 @@ Lokaler Build von main erzeugt dieselben JS/CSS-Dateinamen wie live.
 | autodiscover | CNAME | adsredir.ionos.info |
 | _domainconnect | CNAME | _domainconnect.ionos.com |
 
-Kein DS/DNSKEY (DNSSEC aus), kein CAA, kein AAAA. Weitere DKIM-Selektoren oder Subdomains sind von aussen
-nicht auffindbar: im IONOS-Export pruefen.
+HTTP bisher: http -> https 308; Apex -> www 307 (HSTS max-age=63072000); www 200.
 
-## Schritt 1: Code und Pages-Projekt (ohne Domain, ohne Risiko)
-1. Branch pushen, PR gegen main. Achtung: ein Merge nach main loest noch ein Vercel-Deployment aus.
-2. Cloudflare -> Workers & Pages -> Pages -> Connect to Git (Repo Javera-Studio/LIVE-paulavenc-nailartist).
-   Die Cloudflare-GitHub-App braucht Zugriff auf das Repo.
-3. Production branch `main`, Preset Vite, Build `npm run build`, Output `dist`, keine Variablen.
-   Web Analytics nicht aktivieren.
-4. Preview des Branches testen: Seiten, Video, Galerie, Treatwell-Menue, Header, Konsole, Handy.
-5. PR mergen (Freigabe), Production-Build pruefen.
-
-## Schritt 2: DNS zu Cloudflare, Website noch auf Vercel
-1. Zone anlegen (Free). Alle Eintraege oben anlegen bzw. den Import Zeile fuer Zeile vergleichen.
-2. ALLE Eintraege auf "DNS only", auch @ und www.
-3. Bei IONOS nur die Nameserver aendern (kein Domaintransfer, Postfaecher bleiben).
-4. Nach "Active": DNS vergleichen, Website pruefen, E-Mail senden UND empfangen.
-
-## Schritt 3: Umschalten auf Pages
-1. Pages -> Custom domains: www.paulavenc.at hinzufuegen (ersetzt den Vercel-CNAME).
-2. Apex: A @ 192.0.2.1, Proxy an.
-3. Redirect Rule: Hostname = paulavenc.at -> 301 auf concat("https://www.paulavenc.at", http.request.uri.path),
-   Query-String beibehalten.
-4. SSL/TLS: Always Use HTTPS an, Minimum TLS 1.2, TLS 1.3 an. Rocket Loader und Email Obfuscation aus.
-5. Direkt danach Phase B laut javera-security-check.md (inkl. TLS 1.0/1.1 wird abgelehnt).
-   HSTS: kommt aus public/_headers; nicht zusaetzlich in der Zone setzen. Die Apex-Weiterleitung hat dann
-   voraussichtlich keinen HSTS-Header (bisher vorhanden): in Phase B pruefen und entscheiden.
+## DNS-Umstellung
+1. **IONOS-DNS vollständig exportieren** (bzw. jeden Eintrag abfotografieren) und mit der Tabelle abgleichen.
+   Weitere DKIM-Selektoren und Subdomains sind von außen nicht sichtbar.
+2. **DNSSEC prüfen:** am 23.12.2026 kein DS/DNSKEY. Kurz vor der Umstellung erneut prüfen; falls aktiv,
+   erst deaktivieren und 48 h warten.
+3. Zone im Kundenkonto anlegen, alle Einträge übernehmen, **alles "DNS only"** (auch @ und www).
+4. Nur die Nameserver bei IONOS ändern (Domain und Postfächer bleiben dort).
+5. Nach "Active": DNS vergleichen; **E-Mail an office@paulavenc.at empfangen und von dort senden**.
+6. Später umschalten: Pages -> Custom domains `paulavenc.at` und `www.paulavenc.at`.
+7. Redirect Rule: Hostname = www.paulavenc.at -> 301 auf concat("https://paulavenc.at", http.request.uri.path),
+   Query beibehalten.
+8. Always Use HTTPS an, Minimum TLS 1.2, TLS 1.3 an, Rocket Loader und Email Obfuscation aus,
+   HSTS nicht zusätzlich in der Zone setzen.
+9. Sofort Phase B laut JAVERA-Security-Check (HTTP/HTTPS, www, 404, Header, TLS 1.0/1.1 abgelehnt).
+10. Google Search Console: Sitemap https://paulavenc.at/sitemap.xml einreichen.
 
 ## Rollback
-Vercel-Projekt 14 Tage aktiv lassen. In der Cloudflare-Zone @ und www wieder auf die Vercel-Werte oben
-(DNS only) und die Redirect Rule deaktivieren. Nameserver dafuer nicht zurueckstellen.
+Vercel-Projekt mindestens 14 Tage aktiv lassen. Custom Domains in Pages entfernen, @ und www in der
+Cloudflare-Zone auf die Vercel-Werte oben (DNS only), Redirect Rule deaktivieren. Vorher in Vercel prüfen, dass
+beide Domains noch zugeordnet sind. Nameserver nicht zurückstellen (wirkt erst nach Stunden).
 
-## Nach 14 stabilen Tagen
-vercel.json entfernen, Vercel-Projekt loeschen, CLAUDE.md (Hosting/Header) aktualisieren.
+## Abschluss
+Nach 14 stabilen Tagen: Vercel-Domains entfernen, Git-Verbindung trennen, Projekt löschen, `vercel.json`
+entfernen, Testprojekt `paulavenc-test` im JAVERA-Konto löschen.
 
-## Offen: Datenschutzerklaerung
-Nennt keinen Hoster. Vorschlag: Abschnitt zu Cloudflare (Hosting/CDN/DNS, Verarbeitung auch in den USA
-moeglich), vor Schritt 3, nur nach Freigabe.
+## Zustimmung von Paula nötig
+Zwei-Klick-Lösung (Menü erst nach Klick), Datenschutzerklärung und Impressum (`datenschutz-vorschlag.md`),
+Konten und Repository-Übertragung, Umstellung DNS und Hauptadresse ohne www, Veröffentlichung.
+**Vor dem Merge nach main:** Er veröffentlicht sofort auf Vercel. Canonical zeigt schon auf den Apex; in
+Vercel daher gleichzeitig `paulavenc.at` als Hauptdomain setzen oder erst beim Umzug mergen.

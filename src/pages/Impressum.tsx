@@ -20,7 +20,6 @@ export default function ImpressumPage() {
         <div className="gold-divider my-8" />
 
         <div className="space-y-8 font-light leading-relaxed text-foreground/85">
-
           {/* Rechtliche Grundlage */}
           <p className="text-sm text-foreground/60">
             Angaben gemäß Informationspflicht laut §5 E-Commerce Gesetz, §14 Unternehmensgesetzbuch,
@@ -44,7 +43,10 @@ export default function ImpressumPage() {
             </p>
             <p>
               E-Mail:{" "}
-              <a href="mailto:office@paulavenc.at" className="text-foreground transition hover:text-rose">
+              <a
+                href="mailto:office@paulavenc.at"
+                className="text-foreground transition hover:text-rose"
+              >
                 office@paulavenc.at
               </a>
             </p>
@@ -52,19 +54,30 @@ export default function ImpressumPage() {
 
           {/* Unternehmensangaben */}
           <div className="space-y-1">
-            <p><span className="font-medium text-foreground">Unternehmensgegenstand:</span> Nageldesign</p>
-            <p><span className="font-medium text-foreground">GLN:</span> 9110033728152</p>
-            <p><span className="font-medium text-foreground">UID-Nummer:</span> ATU79520635</p>
-            <p><span className="font-medium text-foreground">GISA:</span> 36069972</p>
+            <p>
+              <span className="font-medium text-foreground">Unternehmensgegenstand:</span>{" "}
+              Nageldesign
+            </p>
+            <p>
+              <span className="font-medium text-foreground">GLN:</span> 9110033728152
+            </p>
+            <p>
+              <span className="font-medium text-foreground">UID-Nummer:</span> ATU79520635
+            </p>
+            <p>
+              <span className="font-medium text-foreground">GISA:</span> 36069972
+            </p>
           </div>
 
           {/* Berufsrecht */}
           <div className="space-y-1">
-            <p><span className="font-medium text-foreground">Mitglied bei:</span> WKO</p>
+            <p>
+              <span className="font-medium text-foreground">Mitglied bei:</span> WKO
+            </p>
             <p>
               <span className="font-medium text-foreground">Berufsrecht:</span> Gewerbeordnung:{" "}
               <a
-                href="http://www.ris.bka.gv.at"
+                href="https://www.ris.bka.gv.at"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-foreground transition hover:text-rose"
@@ -76,16 +89,19 @@ export default function ImpressumPage() {
               <span className="font-medium text-foreground">Aufsichtsbehörde/Gewerbebehörde:</span>{" "}
               Magistratisches Bezirksamt des I. Bezirkes
             </p>
-            <p><span className="font-medium text-foreground">Berufsbezeichnung:</span> Modellieren von Fingernägeln</p>
+            <p>
+              <span className="font-medium text-foreground">Berufsbezeichnung:</span> Modellieren
+              von Fingernägeln
+            </p>
           </div>
 
           {/* Urheberrecht */}
           <div className="space-y-2">
             <p className="font-medium text-foreground">Urheberrecht</p>
             <p>
-              Alle auf dieser Website verwendeten Fotos und Inhalte sind Eigentum von Paula Venc und urheberrechtlich
-              geschützt. Eine Verwendung, Vervielfältigung oder Weitergabe ohne ausdrückliche Zustimmung ist nicht
-              gestattet.
+              Alle auf dieser Website verwendeten Fotos und Inhalte sind Eigentum von Paula Venc und
+              urheberrechtlich geschützt. Eine Verwendung, Vervielfältigung oder Weitergabe ohne
+              ausdrückliche Zustimmung ist nicht gestattet.
             </p>
           </div>
 
@@ -109,7 +125,6 @@ export default function ImpressumPage() {
               Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.
             </p>
           </div>
-
         </div>
       </div>
     </main>

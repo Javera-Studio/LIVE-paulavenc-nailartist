@@ -1,28 +1,31 @@
 import * as React from "react";
+import TreatwellMenu from "../components/TreatwellMenu";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import heroNails from "@/assets/hero-nails.jpg";
-import aboutArtist from "@/assets/paula-portrait.png";
+import aboutArtist from "@/assets/paula-portrait.webp";
 import logo from "@/assets/logo-paula-venc.jpg";
-import nailLengths from "@/assets/nagellaenge.png";
+import nailLengths from "@/assets/nagellaenge.webp";
 import g1 from "@/assets/gallery-1.jpg";
-import showcaseVideo from "@/assets/showcase.mp4?url";
 import g2 from "@/assets/gallery-2.jpg";
 import g3 from "@/assets/gallery-3.jpg";
 import g4 from "@/assets/gallery-4.jpg";
-import g5 from "@/assets/gallery-5.jpg";
-import g6 from "@/assets/gallery-6.jpg";
-import g7 from "@/assets/gallery-7.jpg";
+import g5 from "@/assets/gallery-5.webp";
+import g6 from "@/assets/gallery-6.webp";
+import g7 from "@/assets/gallery-7.webp";
 import g8 from "@/assets/gallery-8.jpg";
 import g9 from "@/assets/gallery-9.jpg";
-import studio1 from "@/assets/studio-1.jpg";
-import studio2 from "@/assets/studio-2.jpg";
-import studio3 from "@/assets/studio-3.jpg";
-import studio4 from "@/assets/studio-4.jpg";
-import javeraLogo from "@/assets/Javera.logo.rund.png";
+import studio1 from "@/assets/studio-1.webp";
+import studio2 from "@/assets/studio-2.webp";
+import studio3 from "@/assets/studio-3.webp";
+import studio4 from "@/assets/studio-4.webp";
+import javeraLogo from "@/assets/javera-logo.webp";
 const BOOKING_URL = "https://buchung.treatwell.at/ort/nagelstudio-paula-venc-private-nailartist/";
 
 export default function IndexPage() {
+  React.useEffect(() => {
+    document.title = "Paula Venc – Private Nailartist Wien";
+  }, []);
   return <Index />;
 }
 
@@ -48,22 +51,34 @@ function Nav() {
           style={{ color: "#F4E9E3" }}
         >
           <li>
-            <a href="#services" className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+            <a
+              href="#services"
+              className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+            >
               Leistungen
             </a>
           </li>
           <li>
-            <a href="#gallery" className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+            <a
+              href="#gallery"
+              className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+            >
               Galerie
             </a>
           </li>
           <li>
-            <a href="#about" className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+            <a
+              href="#about"
+              className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+            >
               Über mich
             </a>
           </li>
           <li>
-            <a href="#booking" className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+            <a
+              href="#booking"
+              className="transition hover:text-gold drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+            >
               Termin
             </a>
           </li>
@@ -141,11 +156,17 @@ function Hero() {
           >
             Deine Auszeit für perfekte, natürliche Nägel
           </h1>
-          <p className="mx-auto mt-8 max-w-xl whitespace-pre-line font-serif text-lg leading-[1.7] drop-shadow-[0_1px_4px_rgba(0,0,0,0.55)] md:text-xl md:leading-[1.7]" style={{ color: "#DDB7BC" }}>
+          <p
+            className="mx-auto mt-8 max-w-xl whitespace-pre-line font-serif text-lg leading-[1.7] drop-shadow-[0_1px_4px_rgba(0,0,0,0.55)] md:text-xl md:leading-[1.7]"
+            style={{ color: "#DDB7BC" }}
+          >
             {"In privater Atmosphäre –\nmit voller Aufmerksamkeit nur für dich"}
           </p>
           <div className="gold-divider mx-auto my-10" />
-          <p className="mt-3 text-sm font-light tracking-wide drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]" style={{ color: "#E0C4C4" }}>
+          <p
+            className="mt-3 text-sm font-light tracking-wide drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]"
+            style={{ color: "#E0C4C4" }}
+          >
             <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
           </p>
           <p className="mt-2 text-[11px] uppercase tracking-[0.3em] text-gold/90 drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]">
@@ -153,7 +174,10 @@ function Hero() {
           </p>
           <div className="mt-12 flex flex-col items-center gap-4">
             <CtaButton />
-            <p className="text-sm font-light italic drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]" style={{ color: "#D4AEAE" }}>
+            <p
+              className="text-sm font-light italic drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]"
+              style={{ color: "#D4AEAE" }}
+            >
               Beliebte Termine schnell vergeben.
             </p>
           </div>
@@ -167,43 +191,21 @@ function Hero() {
   );
 }
 
-function VideoShowcase() {
-  return (
-    <section className="bg-background pb-20 md:pb-28">
-      <div className="mx-auto max-w-5xl px-6 md:px-10">
-        <div className="relative overflow-hidden rounded-[1.75rem] shadow-elegant">
-          <video
-            ref={(el) => {
-              if (el) el.playbackRate = 0.5;
-            }}
-            src={showcaseVideo}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            className="aspect-[16/9] w-full object-cover"
-          />
-
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-rose/10 via-transparent to-nude/20" />
-        </div>
-        <p className="mt-5 text-center text-xs uppercase tracking-[0.3em] text-muted-foreground">
-          Nagelstudio in Wien, 1010 — nur wenige Gehminuten von der Station Schwarzenbergplatz
-        </p>
-        <div className="mt-10 flex justify-center">
-          <CtaButton />
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function USP() {
   const items = [
     { t: "Private Atmosphäre", d: "Keine andere Kundin gleichzeitig — du hast den Raum für dich." },
-    { t: "Präzise & sauber", d: "Russian Manicure mit höchster Genauigkeit und sterilen Werkzeugen." },
-    { t: "Natürliche Eleganz", d: "Fokus auf zarte, alltagstaugliche Designs in Nude- und Rosétönen." },
-    { t: "Über 650 Kundinnen", d: "Vertrauen aus Jahren Erfahrung — viele kommen seit dem ersten Termin wieder." },
+    {
+      t: "Präzise & sauber",
+      d: "Russian Manicure mit höchster Genauigkeit und sterilen Werkzeugen.",
+    },
+    {
+      t: "Natürliche Eleganz",
+      d: "Fokus auf zarte, alltagstaugliche Designs in Nude- und Rosétönen.",
+    },
+    {
+      t: "Über 650 Kundinnen",
+      d: "Vertrauen aus Jahren Erfahrung — viele kommen seit dem ersten Termin wieder.",
+    },
   ];
   return (
     <section className="py-24 md:py-32">
@@ -224,7 +226,9 @@ function USP() {
               <span className="font-serif text-sm text-gold">0{i + 1}</span>
               <h3 className="mt-3 font-serif text-xl text-foreground">{it.t}</h3>
               <div className="mt-3 h-px w-8 bg-border" />
-              <p className="mt-4 text-sm font-light leading-relaxed text-muted-foreground">{it.d}</p>
+              <p className="mt-4 text-sm font-light leading-relaxed text-muted-foreground">
+                {it.d}
+              </p>
             </article>
           ))}
         </div>
@@ -238,9 +242,20 @@ function USP() {
 
 function Stars() {
   return (
-    <div aria-label="5 von 5 Sternen" className="flex items-center justify-center gap-1 text-gold">
+    <div
+      role="img"
+      aria-label="5 von 5 Sternen"
+      className="flex items-center justify-center gap-1 text-gold"
+    >
       {Array.from({ length: 5 }).map((_, i) => (
-        <svg key={i} width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <svg
+          key={i}
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
           <path d="M12 2.5l2.95 6.36 6.8.7-5.1 4.78 1.45 6.86L12 17.77 5.9 21.2l1.45-6.86-5.1-4.78 6.8-.7L12 2.5z" />
         </svg>
       ))}
@@ -250,21 +265,29 @@ function Stars() {
 
 function Trust() {
   const testimonials = [
-    { text: "Perfekte Nägel – wie immer! Komme seit Jahren und bin jedes Mal begeistert.", name: "Ursula" },
+    {
+      text: "Perfekte Nägel – wie immer! Komme seit Jahren und bin jedes Mal begeistert.",
+      name: "Ursula",
+    },
     { text: "Sauber, hygienisch, arbeitet sehr genau!", name: "Natascha" },
     {
       text: "Ich war anfangs skeptisch, aber das Ergebnis ist einfach wunderschön. So präzise und sauber gearbeitet – ich liebe meine Nägel!",
       name: "Sabrina",
     },
     { text: "Super Maniküristin – die japanische Maniküre sieht toll aus.", name: "Miriam" },
-    { text: "Excellent service, with great care and attention to detail. Definitely recommended!", name: "Francesca" },
+    {
+      text: "Excellent service, with great care and attention to detail. Definitely recommended!",
+      name: "Francesca",
+    },
     { text: "Die Beste in Wien – immer top Ergebnis und wunderschöne Nägel.", name: "Aleksandra" },
   ];
   return (
     <section className="bg-nude py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6 text-center md:px-10">
         <p className="text-xs uppercase tracking-[0.35em] text-rose">Bewertungen</p>
-        <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">Das sagen meine Kundinnen</h2>
+        <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">
+          Das sagen meine Kundinnen
+        </h2>
         <div className="mx-auto gold-divider my-8" />
         <p className="text-sm font-light text-muted-foreground">
           <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
@@ -298,61 +321,32 @@ function Trust() {
   );
 }
 
-// Entspricht dem offiziellen Treatwell-Widget (widget-button.js): das Skript erzeugt lediglich einen
-// iframe auf data-widget-url. Wir rendern ihn direkt, damit er nicht von Skript-Blockern abhängt.
-const TREATWELL_MENU_URL =
-  "https://buchung.treatwell.at/ort/506179/menue/?utm_source=widget&utm_medium=partners&utm_campaign=website_embed";
-
-function TreatwellMenu() {
-  return (
-    <div className="mx-auto mt-12 max-w-4xl rounded-2xl bg-background p-2 shadow-soft sm:p-4">
-      <iframe
-        src={TREATWELL_MENU_URL}
-        title="Leistungen und Preise – Treatwell-Buchungsmenü"
-        loading="lazy"
-        referrerPolicy="strict-origin-when-cross-origin"
-        className="block h-[640px] w-full rounded-xl border-0 md:h-[900px]"
-      />
-      <p className="px-3 pb-3 pt-4 text-center text-xs font-light leading-relaxed text-muted-foreground">
-        Das Menü wird live von Treatwell geladen; dabei werden Daten an Treatwell übermittelt (siehe{" "}
-        <a href="/datenschutz" className="underline underline-offset-4 hover:text-rose">
-          Datenschutz
-        </a>
-        ).{" "}
-        <a
-          href="https://buchung.treatwell.at/ort/nagelstudio-paula-venc-private-nailartist/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="underline underline-offset-4 hover:text-rose"
-        >
-          Menü bei Treatwell öffnen
-        </a>
-      </p>
-    </div>
-  );
-}
-
 function Services() {
   return (
     <section id="services" className="bg-nude/40 py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Leistungen & Preise</p>
-          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">Nageldesign & Maniküre in Wien</h2>
+          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">
+            Nageldesign & Maniküre in Wien
+          </h2>
           <div className="mx-auto gold-divider my-8" />
           <p className="text-sm font-light leading-relaxed text-muted-foreground">
-            Entdecke meine Behandlungen und finde ganz einfach den passenden Termin für deine Wunschnägel.
+            Entdecke meine Behandlungen und finde ganz einfach den passenden Termin für deine
+            Wunschnägel.
           </p>
         </div>
-        <TreatwellMenu />
+        <TreatwellMenu bookingUrl={BOOKING_URL} />
         <div className="mt-24 grid items-center gap-12 md:grid-cols-2">
           <div>
             <p className="text-xs uppercase tracking-[0.35em] text-rose">Nagellänge</p>
-            <h3 className="mt-4 font-serif text-3xl text-foreground md:text-4xl">Finde deine Länge</h3>
+            <h3 className="mt-4 font-serif text-3xl text-foreground md:text-4xl">
+              Finde deine Länge
+            </h3>
             <div className="gold-divider my-6" />
             <p className="text-sm font-light leading-relaxed text-muted-foreground">
-              Damit du deine Wunschlänge ganz einfach bestimmen kannst, orientiere dich an unserer Übersicht — gemessen
-              ab der Fingerkuppe.
+              Damit du deine Wunschlänge ganz einfach bestimmen kannst, orientiere dich an unserer
+              Übersicht — gemessen ab der Fingerkuppe.
             </p>
             <ul className="mt-6 space-y-2 text-sm font-light text-foreground/80">
               <li>
@@ -387,7 +381,9 @@ function Gallery() {
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Galerie</p>
-          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">Ausgewählte Arbeiten</h2>
+          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">
+            Ausgewählte Arbeiten
+          </h2>
           <div className="mx-auto gold-divider my-8" />
         </div>
         <div className="mt-12 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
@@ -395,7 +391,7 @@ function Gallery() {
             <div key={i} className="overflow-hidden rounded-xl bg-background shadow-soft">
               <img
                 src={src}
-                alt={`Nail design ${i + 1}`}
+                alt={`Naildesign von Paula Venc, Beispiel ${i + 1}`}
                 width={1024}
                 height={1024}
                 loading="lazy"
@@ -443,23 +439,25 @@ function About() {
         </div>
         <div className="order-1 md:order-2">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Über mich</p>
-          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">Hi, ich bin Paula.</h2>
+          <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">
+            Hi, ich bin Paula.
+          </h2>
           <div className="gold-divider my-8" />
           <p className="text-base font-light leading-relaxed text-muted-foreground">
-            Seit 2018 arbeite ich als Nageldesignerin in Wien und habe mich auf kurze, natürliche Gelnägel sowie Russian
-            Manicure spezialisiert.
+            Seit 2018 arbeite ich als Nageldesignerin in Wien und habe mich auf kurze, natürliche
+            Gelnägel sowie Russian Manicure spezialisiert.
           </p>
           <p className="mt-5 text-base font-light leading-relaxed text-muted-foreground">
-            Als private Nailartist lege ich besonderen Wert auf präzise, saubere Arbeit und ein Ergebnis, das natürlich
-            wirkt und perfekt zum Alltag passt.
+            Als private Nailartist lege ich besonderen Wert auf präzise, saubere Arbeit und ein
+            Ergebnis, das natürlich wirkt und perfekt zum Alltag passt.
           </p>
           <p className="mt-5 text-base font-light leading-relaxed text-muted-foreground">
-            Dabei verfolge ich eine klare Philosophie: Perfektion bedeutet für mich nicht, makellos zu sein, sondern das
-            Beste aus jedem Detail herauszuholen.
+            Dabei verfolge ich eine klare Philosophie: Perfektion bedeutet für mich nicht, makellos
+            zu sein, sondern das Beste aus jedem Detail herauszuholen.
           </p>
           <p className="mt-5 text-base font-light leading-relaxed text-muted-foreground">
-            Mit viel Sorgfalt und Liebe zum Detail entstehen so Nägel, die Persönlichkeit unterstreichen und sich
-            natürlich und elegant anfühlen.
+            Mit viel Sorgfalt und Liebe zum Detail entstehen so Nägel, die Persönlichkeit
+            unterstreichen und sich natürlich und elegant anfühlen.
           </p>
           <div className="mt-10">
             <CtaButton />
@@ -475,7 +473,8 @@ function Info() {
     <section className="px-6 pb-8 md:px-10">
       <div className="mx-auto max-w-3xl rounded-2xl border border-gold/30 bg-nude px-8 py-6 text-center">
         <p className="text-sm font-light tracking-wide text-foreground/80">
-          <span className="font-serif text-gold">✦</span> &nbsp; Nagelmodellagen sind ab 18 Jahren möglich
+          <span className="font-serif text-gold">✦</span> &nbsp; Nagelmodellagen sind ab 18 Jahren
+          möglich
         </p>
       </div>
     </section>
@@ -507,7 +506,7 @@ function StudioCarousel({ images }: { images: { src: string; alt: string }[] }) 
             key={i}
             src={img.src}
             alt={img.alt}
-            loading={i === 0 ? "eager" : "lazy"}
+            loading="lazy"
             className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1800ms] ease-in-out ${
               i === index ? "opacity-100" : "opacity-0"
             }`}
@@ -552,7 +551,7 @@ function StudioCarousel({ images }: { images: { src: string; alt: string }[] }) 
 
 function Studio() {
   const images = [
-    { src: studio1, alt: "Empfangsbereich des Studios mit zarten Roséˇtönen" },
+    { src: studio1, alt: "Empfangsbereich des Studios mit zarten Rosétönen" },
     { src: studio2, alt: "Eingang und Treppe zum Studio" },
     { src: studio3, alt: "Arbeitsplatz mit Nagellack-Wand" },
     { src: studio4, alt: "Detailansicht des Behandlungsplatzes" },
@@ -567,8 +566,8 @@ function Studio() {
           </h2>
           <div className="mx-auto gold-divider my-8" />
           <p className="text-base font-light leading-relaxed text-muted-foreground">
-            Während deines Termins ist keine weitere Kundin im Studio – so kannst du dich ganz entspannt auf dich
-            konzentrieren und die Zeit genießen.
+            Während deines Termins ist keine weitere Kundin im Studio – so kannst du dich ganz
+            entspannt auf dich konzentrieren und die Zeit genießen.
           </p>
         </div>
 
@@ -610,7 +609,9 @@ function Hours() {
           <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">Öffnungszeiten</h2>
           <div className="mx-auto gold-divider my-8" />
         </div>
-        <p className="mt-3 text-sm font-light text-foreground/60 text-center">Termine nur nach Vereinbarung</p>
+        <p className="mt-3 text-sm font-light text-foreground/60 text-center">
+          Termine nur nach Vereinbarung
+        </p>
         <ul className="mx-auto max-w-lg space-y-3 text-sm font-light">
           {hours.map((h) => (
             <li
@@ -618,11 +619,16 @@ function Hours() {
               className="grid grid-cols-[14px_1fr_auto] items-center gap-4 border-b border-foreground/10 pb-3"
             >
               <span
-                className={"h-2.5 w-2.5 rounded-full " + (h.open ? "bg-foreground" : "border border-foreground/40")}
+                className={
+                  "h-2.5 w-2.5 rounded-full " +
+                  (h.open ? "bg-foreground" : "border border-foreground/40")
+                }
                 aria-hidden="true"
               />
               <span className="text-foreground/85">{h.day}</span>
-              <span className={h.open ? "text-foreground/85" : "text-muted-foreground"}>{h.time}</span>
+              <span className={h.open ? "text-foreground/85" : "text-muted-foreground"}>
+                {h.time}
+              </span>
             </li>
           ))}
         </ul>
@@ -639,7 +645,9 @@ function Booking() {
     <section id="booking" className="px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto max-w-3xl rounded-[2rem] bg-foreground px-8 py-20 text-center text-background shadow-elegant md:px-16">
         <p className="text-xs uppercase tracking-[0.35em] text-rose">Termin</p>
-        <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">Bereit für gepflegte, natürliche Nägel?</h2>
+        <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">
+          Bereit für gepflegte, natürliche Nägel?
+        </h2>
         <div className="mx-auto my-8 h-px w-16 bg-gold" />
         <p className="mx-auto max-w-md text-base font-light text-background/70">
           Sichere dir jetzt deinen Termin für gepflegte, natürliche Nägel in Wien.
@@ -661,12 +669,18 @@ function Booking() {
 }
 
 function Footer() {
+  // Startwert aus dem Build-Jahr, im Browser aktualisiert (verhindert Hydration-Abweichungen).
+  const [year, setYear] = React.useState(2026);
+  React.useEffect(() => setYear(new Date().getFullYear()), []);
+
   return (
     <footer className="border-t border-border bg-foreground text-background/80">
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-3 md:px-10">
         <div>
           <p className="font-serif text-xl text-background">Paula Venc</p>
-          <p className="mt-2 text-xs uppercase tracking-[0.3em] text-background/60">Private Nailartist · Vienna</p>
+          <p className="mt-2 text-xs uppercase tracking-[0.3em] text-background/60">
+            Private Nailartist · Vienna
+          </p>
         </div>
         <div className="space-y-2 text-sm font-light">
           <p className="text-xs uppercase tracking-[0.3em] text-background/60">Adresse</p>
@@ -710,7 +724,13 @@ function Footer() {
               aria-label="Facebook"
               className="flex h-10 w-10 items-center justify-center rounded-full border border-background/20 transition hover:border-rose hover:text-rose"
             >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
                 <path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.6V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.6H7.6V14h2.7v8h3.2z" />
               </svg>
             </a>
@@ -719,7 +739,7 @@ function Footer() {
       </div>
       <div className="border-t border-background/10">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-2 px-6 py-5 text-xs text-background/50 md:flex-row md:items-center md:px-10">
-          <p>© {new Date().getFullYear()} Paula Venc — Private Nailartist</p>
+          <p>© {year} Paula Venc — Private Nailartist</p>
           <div className="flex gap-6">
             <Link to="/impressum" className="transition hover:text-rose">
               Impressum
