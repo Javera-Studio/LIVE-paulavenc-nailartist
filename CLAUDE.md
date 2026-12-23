@@ -170,3 +170,9 @@ Keine `http://`-Ressourcen-Einbindungen gefunden. Zwei reine Text-Links in `src/
 | **Malware-/Blacklist-Scan** | Google Safe Browsing, VirusTotal, Sucuri SiteCheck | Bei jedem Webseitencheck durchführen |
 | **Registrar-Zugang/2FA** | Beim Registrar | Kompromittierte Registrar-Logins sind ein häufiger Grund für gehackte Kundenseiten |
 | **Treatwell-Buchungsstrecke** | Bei Treatwell | Liegt außerhalb unserer Kontrolle – dort eingegebene Kundendaten (Termine, ggf. Zahlungsdaten) werden nicht von diesem Repo verarbeitet |
+
+## Hosting-Migration (Stand 23.12.2026)
+
+Umzug von Vercel zu Cloudflare Pages in Vorbereitung, live ist noch Vercel. Ablauf, DNS-Ausgangszustand und
+offene Punkte: `docs/cloudflare-migration.md`. Bis zur Abschaltung von Vercel Header in `vercel.json` und
+`public/_headers` gleich halten. Paketmanager ist npm (`package-lock.json`).
