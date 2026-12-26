@@ -110,7 +110,7 @@ export default function ImpressumPage() {
             <p className="font-medium text-foreground">Verbraucherstreitbeilegung</p>
             <p>
               Zur Teilnahme an einem Streitbeilegungsverfahren vor einer
-              Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.
+              Verbraucherschlichtungsstelle bin ich nicht verpflichtet und nicht bereit.
             </p>
           </div>
         </div>
