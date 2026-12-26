@@ -49,6 +49,8 @@ IONOS-DNS exportieren** und abgleichen.
 7. Always Use HTTPS an, Minimum TLS 1.2, TLS 1.3 an, Rocket Loader, Email Obfuscation und Web Analytics aus.
 8. Live prüfen (http/https, www, 404, Header, TLS 1.0/1.1 abgelehnt, Buchung, Gutschein), E-Mail testen,
    Sitemap in der Search Console einreichen.
+   noindex: Auf https://paulavenc.at darf weder ein Header `X-Robots-Tag: noindex` noch ein robots-Meta-Tag
+   kommen (Ausnahme 404-Seite). Die Regeln in `public/_headers` gelten nur für workers.dev/pages.dev.
 
 ## HSTS
 Cloudflare-Fassung: `max-age=63072000` ohne includeSubDomains/preload (entspricht dem heutigen Apex).
