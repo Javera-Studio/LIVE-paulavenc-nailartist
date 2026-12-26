@@ -16,18 +16,18 @@ const reviews = [
 
 export default function GoogleReviews() {
   return (
-    <div className="mt-16">
-      <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
+    <div className="mt-12">
+      <div className="mx-auto grid max-w-3xl gap-4 md:grid-cols-2">
         {reviews.map((review) => (
           <figure
             key={review.name}
-            className="flex flex-col rounded-2xl bg-background p-8 shadow-soft"
+            className="flex flex-col rounded-2xl bg-background p-5 shadow-soft md:p-6"
           >
             <Stars />
-            <blockquote className="mt-5 flex-1 font-serif text-base italic leading-relaxed text-foreground/90">
+            <blockquote className="mt-3 flex-1 font-serif text-sm italic leading-relaxed text-foreground/90">
               “{review.text}”
             </blockquote>
-            <figcaption className="mt-6 text-xs uppercase tracking-[0.3em] text-muted-foreground">
+            <figcaption className="mt-4 text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
               — {review.name} · Google
             </figcaption>
           </figure>

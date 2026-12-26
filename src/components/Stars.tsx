@@ -8,8 +8,8 @@ export default function Stars() {
       {Array.from({ length: 5 }).map((_, i) => (
         <svg
           key={i}
-          width="14"
-          height="14"
+          width="12"
+          height="12"
           viewBox="0 0 24 24"
           fill="currentColor"
           aria-hidden="true"

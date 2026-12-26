@@ -273,17 +273,17 @@ function Trust() {
           <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
         </p>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
           {testimonials.map((t, i) => (
             <figure
               key={i}
-              className="flex flex-col rounded-2xl bg-background p-8 shadow-soft transition duration-500 hover:-translate-y-1 hover:shadow-elegant"
+              className="flex flex-col rounded-2xl bg-background p-5 shadow-soft md:p-6 transition duration-500 hover:-translate-y-1 hover:shadow-elegant"
             >
               <Stars />
-              <blockquote className="mt-5 flex-1 font-serif text-base italic leading-relaxed text-foreground/90">
+              <blockquote className="mt-3 flex-1 font-serif text-sm italic leading-relaxed text-foreground/90">
                 “{t.text}”
               </blockquote>
-              <figcaption className="mt-6 text-xs uppercase tracking-[0.3em] text-muted-foreground">
+              <figcaption className="mt-4 text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
                 — {t.name}
               </figcaption>
             </figure>
