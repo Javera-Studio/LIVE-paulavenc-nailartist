@@ -109,10 +109,10 @@ Ziel: Inhalte so strukturieren, dass ChatGPT, Google AI Overviews, Perplexity, G
 
 Canonical/Single Source of Truth: [Javera-Studio/javera-dev-standards](https://github.com/Javera-Studio/javera-dev-standards) (SECURITY-STANDARDS.md). Referenzimplementierung für den Next.js-Fall: Sibling-Repo `javera-studio` (`next.config.ts`, `src/lib/rate-limit.ts`, `src/app/api/contact/route.ts`).
 
-**Stack in diesem Repo (Stand 24.12.2026):** Vite + React, beim Build vorgerendert (scripts/prerender.mjs), kein Backend.
-Header in `public/_headers` (Cloudflare Pages) und `vercel.json` (bis zur Abschaltung von Vercel) gleich halten.
-CSP erlaubt nur eigene Quellen und `frame-src https://buchung.treatwell.at`; Schriften sind selbst gehostet.
-Das Treatwell-Menü lädt erst nach Klick (`src/components/TreatwellMenu.tsx`), nie wieder automatisch einbetten.
+**Stack in diesem Repo (Stand 26.12.2026):** Vite + React, vorgerendert, kein Backend. Hosting-Ziel: Cloudflare Workers mit statischen Assets (`wrangler.jsonc`).
+Header in `public/_headers` (Cloudflare) und `vercel.json` (bis zur Abschaltung von Vercel) pflegen; HSTS weicht bewusst ab, siehe `docs/cloudflare-migration.md`.
+CSP erlaubt nur eigene Quellen und `frame-src https://www.phorest.com`; Schriften sind selbst gehostet.
+Das Phorest-Menü lädt erst nach Klick (`src/components/BookingMenu.tsx`), nie wieder automatisch einbetten.
 Aktueller Stand: `docs/security-status.md`.
 
 ### 7. Dinge, die NICHT im Code passieren (manuell prüfen/einstellen)
@@ -129,5 +129,5 @@ Aktueller Stand: `docs/security-status.md`.
 
 ## Hosting-Migration (Stand 24.12.2026)
 
-Umzug zu Cloudflare Pages vorbereitet, live ist noch Vercel. Ablauf, DNS und Übergabe:
+Umzug zu Cloudflare Workers vorbereitet, live ist noch Vercel. Ablauf, DNS und Übergabe:
 `docs/cloudflare-migration.md`. Paketmanager ist npm (`package-lock.json`).

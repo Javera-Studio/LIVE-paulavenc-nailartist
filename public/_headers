@@ -1,8 +1,9 @@
-# Cloudflare Pages: entspricht den Headern in vercel.json (HSTS wie bisher live).
+# Cloudflare Pages: entspricht den Headern in vercel.json (Ausnahme HSTS: wie bisher auf dem Apex, ohne
+# includeSubDomains/preload, weil autodiscover.paulavenc.at kein HTTPS kann).
 # Aenderungen bis zur Abschaltung von Vercel in beiden Dateien nachziehen.
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src https://buchung.treatwell.at; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
-  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src https://www.phorest.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=63072000
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -19,4 +20,7 @@ https://:project.pages.dev/*
   X-Robots-Tag: noindex
 
 https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:project.:subdomain.workers.dev/*
   X-Robots-Tag: noindex

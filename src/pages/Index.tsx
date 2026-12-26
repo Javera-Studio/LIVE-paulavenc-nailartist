@@ -1,5 +1,8 @@
 import * as React from "react";
-import TreatwellMenu from "../components/TreatwellMenu";
+import BookingMenu from "../components/BookingMenu";
+import GiftCards from "../components/GiftCards";
+import GoogleReviews from "../components/GoogleReviews";
+import Stars from "../components/Stars";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import heroNails from "@/assets/hero-nails.jpg";
@@ -20,7 +23,7 @@ import studio2 from "@/assets/studio-2.webp";
 import studio3 from "@/assets/studio-3.webp";
 import studio4 from "@/assets/studio-4.webp";
 import javeraLogo from "@/assets/javera-logo.webp";
-const BOOKING_URL = "https://buchung.treatwell.at/ort/nagelstudio-paula-venc-private-nailartist/";
+const BOOKING_URL = "https://www.phorest.com/salon/paulavenc";
 
 export default function IndexPage() {
   React.useEffect(() => {
@@ -240,29 +243,6 @@ function USP() {
   );
 }
 
-function Stars() {
-  return (
-    <div
-      role="img"
-      aria-label="5 von 5 Sternen"
-      className="flex items-center justify-center gap-1 text-gold"
-    >
-      {Array.from({ length: 5 }).map((_, i) => (
-        <svg
-          key={i}
-          width="14"
-          height="14"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path d="M12 2.5l2.95 6.36 6.8.7-5.1 4.78 1.45 6.86L12 17.77 5.9 21.2l1.45-6.86-5.1-4.78 6.8-.7L12 2.5z" />
-        </svg>
-      ))}
-    </div>
-  );
-}
-
 function Trust() {
   const testimonials = [
     {
@@ -313,6 +293,7 @@ function Trust() {
         <p className="mt-12 text-[11px] uppercase tracking-[0.3em] text-muted-foreground/80">
           Verifizierte Bewertungen über Treatwell
         </p>
+        <GoogleReviews />
         <div className="mt-10">
           <CtaButton />
         </div>
@@ -336,7 +317,7 @@ function Services() {
             Wunschnägel.
           </p>
         </div>
-        <TreatwellMenu bookingUrl={BOOKING_URL} />
+        <BookingMenu bookingUrl={BOOKING_URL} />
         <div className="mt-24 grid items-center gap-12 md:grid-cols-2">
           <div>
             <p className="text-xs uppercase tracking-[0.35em] text-rose">Nagellänge</p>
@@ -653,7 +634,7 @@ function Booking() {
           Sichere dir jetzt deinen Termin für gepflegte, natürliche Nägel in Wien.
         </p>
         <a
-          href="https://buchung.treatwell.at/ort/nagelstudio-paula-venc-private-nailartist/"
+          href={BOOKING_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-10 inline-block rounded-full bg-rose px-10 py-4 text-xs uppercase tracking-[0.25em] text-primary-foreground transition hover:bg-rose-deep"
@@ -718,7 +699,7 @@ function Footer() {
               </svg>
             </a>
             <a
-              href="https://www.facebook.com/Paula-Venc-Private-Nailartist"
+              href="https://www.facebook.com/share/1C6syVXeer/?mibextid=wwXIfr"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
@@ -795,6 +776,7 @@ function Index() {
       <About />
       <Trust />
       <Services />
+      <GiftCards />
       <Gallery />
       <Studio />
       <Hours />
