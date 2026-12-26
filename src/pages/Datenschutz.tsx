@@ -61,10 +61,10 @@ export default function DatenschutzPage() {
               Interesse, Art. 6 Abs. 1 lit. f DSGVO).
             </p>
             <p>
-              Unsere Website läuft bei Cloudflare, Inc., 101 Townsend Street, San Francisco, CA
+              Meine Website läuft bei Cloudflare, Inc., 101 Townsend Street, San Francisco, CA
               94107, USA, als Auftragsverarbeiter. Daten können auch in den USA verarbeitet werden.
               Cloudflare stützt das nach eigenen Angaben auf das EU-US Data Privacy Framework und
-              EU-Standardvertragsklauseln. Wir selbst speichern keine Zugriffsprotokolle; die
+              EU-Standardvertragsklauseln. Ich selbst speichere keine Zugriffsprotokolle; die
               Speicherdauer bei Cloudflare richtet sich nach dessen{" "}
               <ExternalLink href="https://www.cloudflare.com/privacypolicy/">
                 Datenschutzrichtlinie
@@ -73,19 +73,19 @@ export default function DatenschutzPage() {
             </p>
             <p>
               Die Website selbst setzt keine Cookies und verwendet keine Analyse- oder Werbedienste.
-              Schriften und Bilder kommen von unserer eigenen Website.
+              Schriften und Bilder kommen von meiner eigenen Website.
             </p>
           </Section>
 
           <Section title="E-Mail und Telefon">
             <p>
-              Wenn Sie uns kontaktieren, verwenden wir Ihre Angaben, um Ihr Anliegen zu bearbeiten
-              (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Unser E-Mail-Postfach betreibt die IONOS SE,
-              Elgendorfer Straße 57, 56410 Montabaur, Deutschland, in unserem Auftrag.
+              Wenn Sie mich kontaktieren, verwende ich Ihre Angaben, um Ihr Anliegen zu bearbeiten
+              (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Mein E-Mail-Postfach betreibt die IONOS SE,
+              Elgendorfer Straße 57, 56410 Montabaur, Deutschland, in meinem Auftrag.
             </p>
             <p>
-              Wir löschen die Daten, sobald sie nicht mehr gebraucht werden. Unterlagen mit
-              steuerlicher Bedeutung bewahren wir sieben Jahre auf (§ 132 BAO).
+              Ich lösche die Daten, sobald sie nicht mehr gebraucht werden. Unterlagen mit
+              steuerlicher Bedeutung bewahre ich sieben Jahre auf (§ 132 BAO).
             </p>
           </Section>
 
@@ -100,19 +100,25 @@ export default function DatenschutzPage() {
               kein Kauf möglich.
             </p>
             <p>
-              Phorest arbeitet für uns als Auftragsverarbeiter und verarbeitet manche Daten auch in
-              eigener Verantwortung. Gehostet wird bei Amazon Web Services. Eine Verarbeitung
-              außerhalb der EU, insbesondere in den USA, ist nicht ausgeschlossen; Auskunft zu den
-              Garantien erhalten Sie auf Anfrage. Zahlungen wickelt der Zahlungsdienstleister Stripe
-              ab, der sie auch auf Betrug prüft und Daten in den USA verarbeiten kann (
+              Nach den Geschäftsbedingungen von Phorest ist Phorest dabei mein Auftragsverarbeiter;
+              manche Daten verarbeitet Phorest auch in eigener Verantwortung. Phorest nutzt nach
+              eigenen Angaben Amazon Web Services. Eine Verarbeitung außerhalb der EU, insbesondere
+              in den USA, ist nicht ausgeschlossen. Auf Anfrage teile ich Ihnen mit, welche
+              Informationen mir zu den Garantien dafür vorliegen.
+            </p>
+            <p>
+              Für Zahlungen ist in meinem Phorest-Konto der Zahlungsdienstleister Stripe
+              eingerichtet. Stripe prüft Zahlungen auch auf Betrug und kann Daten in den USA
+              verarbeiten (
               <ExternalLink href="https://stripe.com/at/privacy">
                 Datenschutz bei Stripe
               </ExternalLink>
-              ). Wählen Sie eine Zahlung mit Klarna, gelten zusätzlich deren Datenschutzhinweise.
+              ). Falls Ihnen beim Bezahlen Klarna angeboten wird und Sie diese Zahlungsart wählen,
+              gelten zusätzlich die Datenschutzhinweise von Klarna.
             </p>
             <p>
-              Wir speichern Buchungsdaten, solange sie für die Kundenbeziehung gebraucht werden, und
-              Belege sieben Jahre. Mehr dazu:{" "}
+              Ich speichere Buchungsdaten, solange ich sie für die Kundenbeziehung brauche, und
+              Belege sieben Jahre. Für die eigenen Verarbeitungen von Phorest gelten dessen Fristen:{" "}
               <ExternalLink href="https://www.phorest.com/privacy/">
                 Datenschutz bei Phorest
               </ExternalLink>
@@ -120,33 +126,36 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
-          <Section title="Buchungsmenü auf unserer Website">
+          <Section title="Buchungsmenü auf meiner Website">
             <p>
               Das Menü von Phorest wird erst geladen, wenn Sie auf &bdquo;Menü laden&ldquo; klicken.
-              Dann erhalten Phorest und die eingebundenen Dienste Stripe (Zahlung), OneTrust
-              (Cookie-Hinweis) und Sentry (Fehlermeldungen) Daten wie Ihre IP-Adresse.
+              Dann erhalten Phorest und die eingebundenen Dienste Stripe (Zahlung) und OneTrust
+              (Cookie-Hinweis) Daten wie Ihre IP-Adresse. Auf der Buchungsseite von Phorest kommt
+              Sentry (Fehlermeldungen) hinzu.
             </p>
             <p>
-              Dabei bzw. beim Buchen werden Cookies und ähnliche Speicher genutzt, unter anderem für
-              Ihre Cookie-Auswahl (ein Jahr), die Buchung und die Betrugsabwehr (Stripe, bis zu zwei
-              Jahre). Für Statistik und Marketing fragt Phorest in einem eigenen Cookie-Hinweis nach
-              Ihrer Zustimmung.
+              Beim Laden des Menüs bzw. beim Buchen werden Cookies und lokaler Speicher genutzt: für
+              Ihre Cookie-Auswahl (ein Jahr), für die Buchung (teils ohne festes Ablaufdatum) und
+              zur Betrugsabwehr durch Stripe (nach Angaben von Stripe bis zu zwei Jahre). Für
+              Statistik und Marketing fragt Phorest in einem eigenen Cookie-Hinweis nach Ihrer
+              Zustimmung.
             </p>
             <p>
               Rechtsgrundlage für das Laden ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 165
-              Abs. 3 TKG 2021). Sie können sie widerrufen, indem Sie die Seite neu laden und die
-              Cookies in Ihrem Browser löschen. Bereits übermittelte Daten bleiben davon unberührt.
+              Abs. 3 TKG 2021). Sie können sie jederzeit für die Zukunft widerrufen: Laden Sie die
+              Seite neu, dann wird das Menü nicht mehr automatisch geladen. Bereits gespeicherte
+              Daten entfernen Sie, indem Sie in Ihrem Browser die Cookies und Websitedaten löschen.
+              Bereits übermittelte Daten bleiben davon unberührt.
             </p>
           </Section>
 
           <Section title="Gezeigte Bewertungen">
             <p>
-              Wir zeigen ausgewählte Bewertungen mit Vornamen und Text. Sie stammen aus unserem
+              Ich zeige ausgewählte Bewertungen mit Vornamen und Text. Sie stammen aus meinem
               Google-Unternehmensprofil und von Treatwell (berechtigtes Interesse an der Darstellung
-              unserer Arbeit, Art. 6 Abs. 1 lit. f DSGVO). Wir zeigen sie, bis wir die Website
-              ändern oder Sie widersprechen. Die Echtheit der Google-Bewertungen wird nicht
-              überprüft. Beim Besuch unserer Website werden keine Daten an Google oder Treatwell
-              übermittelt.
+              meiner Arbeit, Art. 6 Abs. 1 lit. f DSGVO). Ich zeige sie, bis ich die Website ändere
+              oder Sie widersprechen. Die Echtheit der Google-Bewertungen wird nicht überprüft. Beim
+              Besuch meiner Website werden keine Daten an Google oder Treatwell übermittelt.
             </p>
           </Section>
 
@@ -162,8 +171,8 @@ export default function DatenschutzPage() {
             <p>
               Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und
               Datenübertragbarkeit. Eine Einwilligung können Sie jederzeit für die Zukunft
-              widerrufen. Schreiben Sie dafür an <Mail address="office@paulavenc.at" />. Wir selbst
-              treffen keine automatisierten Entscheidungen über Sie.
+              widerrufen. Schreiben Sie dafür an <Mail address="office@paulavenc.at" />. Ich selbst
+              treffe keine automatisierten Entscheidungen über Sie.
             </p>
             <p>
               <strong>Widerspruchsrecht:</strong> Gegen Verarbeitungen aufgrund berechtigter
