@@ -64,15 +64,25 @@ export default function DatenschutzPage() {
           <Section title="Terminbuchung und Gutscheine über Phorest">
             <p>
               Für Terminbuchungen und den Gutscheinkauf nutzen wir die Salonsoftware Phorest der
-              nDevor Systems Ltd (T/A Phorest), Datenschutzbeauftragter: 9 Anglesea Row, Dublin 7,
-              Irland, gdprdpo@phorest.com. Verarbeitet werden insbesondere Ihre Kontakt-, Buchungs-
-              und Zahlungsdaten, um den Termin bzw. Kauf abzuwickeln (Art. 6 Abs. 1 lit. b DSGVO).
-              Zahlungen laufen über Zahlungsdienstleister.
+              nDevor Systems Ltd (T/A Phorest), 66/67 Great Strand Street, Dublin 1, D01 RW84,
+              Irland, Datenschutzbeauftragter: gdprdpo@phorest.com. Verarbeitet werden insbesondere
+              Ihre Kontakt-, Buchungs- und Zahlungsdaten, um den Termin bzw. Kauf abzuwickeln (Art.
+              6 Abs. 1 lit. b DSGVO).
             </p>
             <p>
-              Laut Phorest werden Daten von Personen aus der EU, die über die Phorest-Software
-              verarbeitet werden, innerhalb der EU gespeichert. Gesetzliche Aufbewahrungspflichten,
-              etwa für Buchhaltungsunterlagen, bleiben unberührt.
+              Phorest verarbeitet Kundendaten in unserem Auftrag und teilweise auch in eigener
+              Verantwortung. Laut Datenschutzhinweis von Phorest werden Daten von Personen aus der
+              EU, die über die Software verarbeitet werden, innerhalb der EU gehalten (Amazon Web
+              Services). Die Geschäftsbedingungen von Phorest schließen eine Übermittlung in Länder
+              außerhalb des Europäischen Wirtschaftsraums nicht aus. Näheres:{" "}
+              <a
+                href="https://www.phorest.com/privacy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-rose"
+              >
+                www.phorest.com/privacy
+              </a>
             </p>
           </Section>
 

@@ -8,4 +8,10 @@
 | Header auf HTML, 404, Assets | BESTANDEN | curl auf workers.dev |
 | Konsole, Layout 1440/375/320 px | BESTANDEN | nur erwarteter 404-Eintrag, kein horizontales Scrollen |
 | HTTP->HTTPS, TLS, www auf paulavenc.at | NICHT VERIFIZIERT | erst nach DNS-Umstellung |
-| Datenschutzerklärung/Impressum rechtlich | NICHT VERIFIZIERT | Entwurf, Prüfung offen; ODR-Link im Impressum veraltet |
+| Datenschutzerklärung/Impressum rechtlich | NICHT VERIFIZIERT | ODR-Link entfernt; juristische Prüfung offen |
+
+## Offen, nicht bestätigt (Stand 26.12.2026)
+- Phorest: AVV mit dem Salon nicht vorliegend; Garantien für Übermittlungen außerhalb des EWR in den gelesenen
+  Quellen (phorest.com/privacy, /termsandconditions) nicht genannt; Cookies der Buchungsseite nicht dokumentiert.
+- AStG § 19: Gesetzeswortlaut nicht im Original geprüft.
+- Gewerbebehörde "Bezirksamt des I. Bezirkes": Bezeichnung nicht geprüft.

@@ -91,7 +91,7 @@ export default function ImpressumPage() {
             </p>
             <p>
               <span className="font-medium text-foreground">Berufsbezeichnung:</span> Modellieren
-              von Fingernägeln
+              von Fingernägeln (verliehen in Österreich)
             </p>
           </div>
 
@@ -105,21 +105,9 @@ export default function ImpressumPage() {
             </p>
           </div>
 
-          {/* Online-Streitbeilegung */}
+          {/* Verbraucherschlichtung */}
           <div className="space-y-2">
-            <p className="font-medium text-foreground">Angaben zur Online-Streitbeilegung</p>
-            <p>
-              Verbraucher haben die Möglichkeit, Beschwerden an die Online-Streitbeilegungsplattform
-              der EU zu richten:{" "}
-              <a
-                href="http://ec.europa.eu/odr"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-foreground transition hover:text-rose"
-              >
-                ec.europa.eu/odr
-              </a>
-            </p>
+            <p className="font-medium text-foreground">Verbraucherstreitbeilegung</p>
             <p>
               Zur Teilnahme an einem Streitbeilegungsverfahren vor einer
               Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.
