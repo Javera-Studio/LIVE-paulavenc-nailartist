@@ -53,4 +53,3 @@ Online-Gutscheine aktiviert, Stornofrist 24 Stunden. Sentry wurde nur auf der Bu
 - Widerruf: Cookie-Auswahl im Phorest-Banner nachträglich änderbar? Nicht geprüft.
 - Löschkriterium für Buchungsdaten in der Erklärung muss zur Phorest-Einstellung passen.
 - Drittlandgarantien Phorest: in der Erklärung nicht benannt, weil unbelegt (Art. 13 Abs. 1 lit. f DSGVO).
-- Impressum, Verbraucherschlichtung, verwendet noch "wir".
