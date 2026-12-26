@@ -87,7 +87,7 @@ export default function ImpressumPage() {
             </p>
             <p>
               <span className="font-medium text-foreground">Aufsichtsbehörde/Gewerbebehörde:</span>{" "}
-              Magistratisches Bezirksamt des I. Bezirkes
+              Magistratisches Bezirksamt für den 1. und 8. Bezirk
             </p>
             <p>
               <span className="font-medium text-foreground">Berufsbezeichnung:</span> Modellieren
