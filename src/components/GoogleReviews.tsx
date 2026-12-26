@@ -33,16 +33,13 @@ export default function GoogleReviews() {
           </figure>
         ))}
       </div>
-      <p className="mt-6 text-xs font-light text-muted-foreground">
-        Quelle: Google · Keine eigene Verifizierung der Bewertungen
-      </p>
       <a
         href={GOOGLE_PROFILE_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-3 inline-block py-2 text-sm font-light text-foreground underline underline-offset-4 hover:text-rose"
+        className="mt-6 inline-block py-2 text-sm font-light text-foreground underline underline-offset-4 hover:text-rose"
       >
-        Weitere Kundenbewertungen auf Google lesen
+        Kundenbewertungen auf Google
       </a>
     </div>
   );
