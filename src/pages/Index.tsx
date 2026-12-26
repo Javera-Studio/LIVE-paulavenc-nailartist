@@ -170,10 +170,10 @@ function Hero() {
             className="mt-3 text-sm font-light tracking-wide drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]"
             style={{ color: "#E0C4C4" }}
           >
-            <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
+            Mehrfach ausgezeichnet für höchste Qualität
           </p>
           <p className="mt-2 text-[11px] uppercase tracking-[0.3em] text-gold/90 drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]">
-            Treatwell Top Rated 2023 • 2024 • 2025 • 2026
+            Treatwell Top Rated 2023 · 2024 · 2025 · 2026
           </p>
           <div className="mt-12 flex flex-col items-center gap-4">
             <CtaButton />
@@ -211,7 +211,7 @@ function USP() {
     },
   ];
   return (
-    <section className="py-24 md:py-32">
+    <section className="py-17 md:py-22">
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Warum Paula</p>
@@ -262,7 +262,7 @@ function Trust() {
     { text: "Die Beste in Wien – immer top Ergebnis und wunderschöne Nägel.", name: "Aleksandra" },
   ];
   return (
-    <section className="bg-nude py-24 md:py-32">
+    <section className="bg-nude py-17 md:py-22">
       <div className="mx-auto max-w-6xl px-6 text-center md:px-10">
         <p className="text-xs uppercase tracking-[0.35em] text-rose">Bewertungen</p>
         <h2 className="mt-4 font-serif text-4xl text-foreground md:text-5xl">
@@ -270,7 +270,8 @@ function Trust() {
         </h2>
         <div className="mx-auto gold-divider my-8" />
         <p className="text-sm font-light text-muted-foreground">
-          <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
+          <span className="text-gold">★</span> 5,0 Sterne · Hunderte positive Bewertungen auf
+          Treatwell
         </p>
 
         <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -304,7 +305,7 @@ function Trust() {
 
 function Services() {
   return (
-    <section id="services" className="bg-nude/40 py-24 md:py-32">
+    <section id="services" className="bg-nude/40 py-17 md:py-22">
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Leistungen & Preise</p>
@@ -358,7 +359,7 @@ function Services() {
 function Gallery() {
   const imgs = [g1, g2, g3, g4, g5, g6, g7, g8, g9];
   return (
-    <section id="gallery" className="bg-nude py-24 md:py-32">
+    <section id="gallery" className="bg-nude py-17 md:py-22">
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Galerie</p>
@@ -405,7 +406,7 @@ function Gallery() {
 
 function About() {
   return (
-    <section id="about" className="py-24 md:py-32">
+    <section id="about" className="py-17 md:py-22">
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-6 md:grid-cols-2 md:px-10">
         <div className="relative order-2 md:order-1">
           <div className="absolute -inset-5 -z-10 rounded-[2rem] bg-nude" />
@@ -538,7 +539,7 @@ function Studio() {
     { src: studio4, alt: "Detailansicht des Behandlungsplatzes" },
   ];
   return (
-    <section id="studio" className="bg-background py-24 md:py-32">
+    <section id="studio" className="bg-background py-17 md:py-22">
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-rose">Studio & Atmosphäre</p>
@@ -581,7 +582,7 @@ function Hours() {
   return (
     <section
       id="oeffnungszeiten"
-      className="px-6 py-24 md:px-10 md:py-32"
+      className="px-6 py-17 md:px-10 md:py-22"
       style={{ backgroundColor: "color-mix(in oklab, var(--rose) 28%, white)" }}
     >
       <div className="mx-auto max-w-3xl">
@@ -623,7 +624,7 @@ function Hours() {
 
 function Booking() {
   return (
-    <section id="booking" className="px-6 py-24 md:px-10 md:py-32">
+    <section id="booking" className="px-6 py-17 md:px-10 md:py-22">
       <div className="mx-auto max-w-3xl rounded-[2rem] bg-foreground px-8 py-20 text-center text-background shadow-elegant md:px-16">
         <p className="text-xs uppercase tracking-[0.35em] text-rose">Termin</p>
         <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">

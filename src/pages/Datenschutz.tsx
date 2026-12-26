@@ -49,20 +49,30 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
-          <Section title="Kontakt mit uns">
+          <Section title="Kontakt per E-Mail oder Telefon">
             <p>
-              Wenn Sie per Formular auf der Website oder per E-Mail Kontakt mit uns aufnehmen,
-              werden Ihre angegebenen Daten zwecks Bearbeitung der Anfrage und für den Fall von
-              Anschlussfragen gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung
-              weiter.
+              Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre Angaben, um
+              die Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Wir speichern sie,
+              solange es dafür erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen.
+            </p>
+            <p>
+              Unser E-Mail-Postfach wird von der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur,
+              Deutschland, betrieben.
             </p>
           </Section>
 
-          <Section title="Terminbuchung über externe Anbieter">
+          <Section title="Terminbuchung und Gutscheine über Phorest">
             <p>
-              Für Terminbuchungen und den Gutscheinkauf werden Sie auf externe Plattformen (derzeit
-              Phorest) weitergeleitet. Dabei gelten die Datenschutzbestimmungen der jeweiligen
-              Anbieter.
+              Für Terminbuchungen und den Gutscheinkauf nutzen wir die Salonsoftware Phorest der
+              nDevor Systems Ltd (T/A Phorest), Datenschutzbeauftragter: 9 Anglesea Row, Dublin 7,
+              Irland, gdprdpo@phorest.com. Verarbeitet werden insbesondere Ihre Kontakt-, Buchungs-
+              und Zahlungsdaten, um den Termin bzw. Kauf abzuwickeln (Art. 6 Abs. 1 lit. b DSGVO).
+              Zahlungen laufen über Zahlungsdienstleister.
+            </p>
+            <p>
+              Laut Phorest werden Daten von Personen aus der EU, die über die Phorest-Software
+              verarbeitet werden, innerhalb der EU gespeichert. Gesetzliche Aufbewahrungspflichten,
+              etwa für Buchhaltungsunterlagen, bleiben unberührt.
             </p>
           </Section>
 
@@ -81,21 +91,23 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
-          <Section title="Cookies">
+          <Section title="Cookies und Analyse">
             <p>
-              Unsere Website selbst setzt keine Cookies zu Analyse- oder Werbezwecken. Das
-              Phorest-Menü kann nach dem Laden eigene Cookies setzen (siehe oben).
+              Unsere Website selbst setzt keine Cookies und verwendet keine Analyse- oder
+              Werbedienste. Schriften werden von unserem eigenen Server geladen. Das Phorest-Menü
+              kann nach dem Laden eigene Cookies setzen (siehe oben).
             </p>
           </Section>
 
           <Section title="Hosting und Server-Logfiles">
             <p>
-              Unsere Website wird über Cloudflare (Cloudflare, Inc., 101 Townsend Street, San
-              Francisco, CA 94107, USA) bereitgestellt. Beim Aufruf werden technisch erforderliche
-              Daten wie IP-Adresse, Browsertyp, aufgerufene Seite und Uhrzeit verarbeitet, um die
-              Website sicher auszuliefern (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).
-              Dabei können Daten auch in den USA verarbeitet werden; Cloudflare ist nach dem EU-US
-              Data Privacy Framework zertifiziert.
+              Unsere Website wird über Cloudflare als unseren Auftragsverarbeiter (Cloudflare, Inc.,
+              101 Townsend Street, San Francisco, CA 94107, USA) bereitgestellt. Beim Aufruf werden
+              technisch erforderliche Daten wie IP-Adresse, Browsertyp, aufgerufene Seite und
+              Uhrzeit verarbeitet, um die Website sicher auszuliefern (berechtigtes Interesse, Art.
+              6 Abs. 1 lit. f DSGVO). Dabei können Daten auch in den USA verarbeitet werden;
+              Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert und verwendet
+              ergänzend EU-Standardvertragsklauseln.
             </p>
           </Section>
 
@@ -110,16 +122,43 @@ export default function DatenschutzPage() {
             </p>
           </Section>
 
+          <Section title="Bewertungen von Treatwell">
+            <p>
+              Wir zeigen ausgewählte Kundenbewertungen von Treatwell mit Vornamen und Text
+              (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Beim Aufruf unserer Website
+              werden dafür keine Daten an Treatwell übermittelt. Wenn Sie die Entfernung Ihrer
+              Bewertung wünschen, schreiben Sie uns bitte.
+            </p>
+          </Section>
+
+          <Section title="Links zu anderen Diensten">
+            <p>
+              Unsere Website verlinkt unter anderem auf Instagram, Facebook und Google. Es sind
+              keine Plugins dieser Anbieter eingebunden. Daten werden erst übermittelt, wenn Sie
+              einen Link anklicken; dann gelten die Datenschutzbestimmungen des jeweiligen
+              Anbieters.
+            </p>
+          </Section>
+
           <Section title="Ihre Rechte">
             <p>
-              Ihnen stehen grundsätzlich die Rechte auf Auskunft, Berichtigung, Löschung,
-              Einschränkung, Datenübertragbarkeit und Widerspruch zu.
+              Ihnen stehen die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der
+              Verarbeitung und Datenübertragbarkeit zu. Eine erteilte Einwilligung können Sie
+              jederzeit mit Wirkung für die Zukunft widerrufen.
+            </p>
+            <p>
+              <strong>Widerspruchsrecht:</strong> Verarbeiten wir Daten auf Grundlage berechtigter
+              Interessen, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
+              widersprechen (Art. 21 DSGVO).
             </p>
             <p>
               Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht
-              verstößt, können Sie sich bei der österreichischen Datenschutzbehörde beschweren.
+              verstößt, können Sie sich bei der Österreichischen Datenschutzbehörde, Barichgasse
+              40–42, 1030 Wien, beschweren.
             </p>
           </Section>
+
+          <p className="text-sm text-muted-foreground">Stand: Dezember 2026</p>
         </div>
       </div>
     </main>
