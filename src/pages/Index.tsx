@@ -173,7 +173,7 @@ function Hero() {
             <span className="text-gold">★</span> 5.0 Bewertung — über 650 zufriedene Kundinnen
           </p>
           <p className="mt-2 text-[11px] uppercase tracking-[0.3em] text-gold/90 drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]">
-            Treatwell Top Rated 2023 • 2024 • 2025
+            Treatwell Top Rated 2023 • 2024 • 2025 • 2026
           </p>
           <div className="mt-12 flex flex-col items-center gap-4">
             <CtaButton />
