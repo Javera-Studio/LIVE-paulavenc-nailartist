@@ -21,9 +21,9 @@ export default function BookingMenu({ bookingUrl }: { bookingUrl: string }) {
         <div className="flex min-h-[320px] flex-col items-center justify-center rounded-xl bg-nude px-6 py-10 text-center">
           <p className="font-serif text-2xl text-foreground">Leistungen &amp; Preise bei Phorest</p>
           <p className="mt-4 max-w-md text-sm font-light leading-relaxed text-muted-foreground">
-            Mit dem Laden des Menüs werden Daten wie deine IP-Adresse an Phorest übermittelt.
-            Phorest und eingebundene Drittanbieter (z. B. für Analyse und Werbung) können Cookies
-            setzen, auch in Ländern außerhalb der EU.
+            Mit dem Laden des Menüs werden Daten wie deine IP-Adresse an Phorest und eingebundene
+            Dienste wie Stripe (Zahlung) übermittelt. Dabei werden Cookies gesetzt, und Daten können
+            auch außerhalb der EU verarbeitet werden.
           </p>
           <button
             type="button"

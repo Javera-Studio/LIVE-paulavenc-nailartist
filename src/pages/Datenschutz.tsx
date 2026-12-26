@@ -10,6 +10,24 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
+const linkClass = "underline underline-offset-4 hover:text-rose";
+
+function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>
+      {children}
+    </a>
+  );
+}
+
+function Mail({ address }: { address: string }) {
+  return (
+    <a href={`mailto:${address}`} className={linkClass}>
+      {address}
+    </a>
+  );
+}
+
 export default function DatenschutzPage() {
   useEffect(() => {
     document.title = "Datenschutzerklärung – Paula Venc Private Nailartist Wien";
@@ -23,148 +41,138 @@ export default function DatenschutzPage() {
         >
           ← Zurück
         </Link>
-        <h1 className="mt-8 font-serif text-4xl text-foreground md:text-5xl">
+        <h1 className="mt-8 break-words font-serif text-3xl text-foreground hyphens-auto sm:text-4xl md:text-5xl">
           Datenschutzerklärung
         </h1>
         <div className="gold-divider my-8" />
         <div className="space-y-8 font-light leading-relaxed text-foreground/85">
-          <p>
-            Der Schutz Ihrer persönlichen Daten ist uns ein besonderes Anliegen. Wir verarbeiten
-            Ihre Daten daher ausschließlich auf Grundlage der gesetzlichen Bestimmungen (DSGVO, TKG
-            2021).
-          </p>
-
-          <Section title="Verantwortliche">
-            <p>Paula Venc</p>
-            <p>Fichtegasse 7</p>
-            <p>1010 Wien</p>
+          <Section title="Wer ist verantwortlich?">
             <p>
-              E-Mail:{" "}
-              <a
-                href="mailto:office@paulavenc.at"
-                className="text-foreground transition hover:text-rose"
-              >
-                office@paulavenc.at
-              </a>
+              Paula Venc, Fichtegasse 7, 1010 Wien
+              <br />
+              E-Mail: <Mail address="office@paulavenc.at" />, Telefon: +43 664 2215398
             </p>
           </Section>
 
-          <Section title="Kontakt per E-Mail oder Telefon">
+          <Section title="Besuch der Website">
             <p>
-              Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre Angaben, um
-              die Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Wir speichern sie,
-              solange es dafür erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen.
+              Beim Aufruf werden technische Daten wie IP-Adresse, Browser, Gerät, aufgerufene Seite
+              und Uhrzeit verarbeitet, damit die Website sicher angezeigt werden kann (berechtigtes
+              Interesse, Art. 6 Abs. 1 lit. f DSGVO).
             </p>
             <p>
-              Unser E-Mail-Postfach wird von der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur,
-              Deutschland, betrieben.
-            </p>
-          </Section>
-
-          <Section title="Terminbuchung und Gutscheine über Phorest">
-            <p>
-              Für Terminbuchungen und den Gutscheinkauf nutzen wir die Salonsoftware Phorest der
-              nDevor Systems Ltd (T/A Phorest), 66/67 Great Strand Street, Dublin 1, D01 RW84,
-              Irland, Datenschutzbeauftragter: gdprdpo@phorest.com. Verarbeitet werden insbesondere
-              Ihre Kontakt-, Buchungs- und Zahlungsdaten, um den Termin bzw. Kauf abzuwickeln (Art.
-              6 Abs. 1 lit. b DSGVO).
+              Unsere Website läuft bei Cloudflare, Inc., 101 Townsend Street, San Francisco, CA
+              94107, USA, als Auftragsverarbeiter. Daten können auch in den USA verarbeitet werden.
+              Cloudflare stützt das nach eigenen Angaben auf das EU-US Data Privacy Framework und
+              EU-Standardvertragsklauseln. Wir selbst speichern keine Zugriffsprotokolle; die
+              Speicherdauer bei Cloudflare richtet sich nach dessen{" "}
+              <ExternalLink href="https://www.cloudflare.com/privacypolicy/">
+                Datenschutzrichtlinie
+              </ExternalLink>
+              .
             </p>
             <p>
-              Phorest verarbeitet Kundendaten in unserem Auftrag und teilweise auch in eigener
-              Verantwortung. Laut Datenschutzhinweis von Phorest werden Daten von Personen aus der
-              EU, die über die Software verarbeitet werden, innerhalb der EU gehalten (Amazon Web
-              Services). Die Geschäftsbedingungen von Phorest schließen eine Übermittlung in Länder
-              außerhalb des Europäischen Wirtschaftsraums nicht aus. Näheres:{" "}
-              <a
-                href="https://www.phorest.com/privacy/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4 hover:text-rose"
-              >
-                www.phorest.com/privacy
-              </a>
+              Die Website selbst setzt keine Cookies und verwendet keine Analyse- oder Werbedienste.
+              Schriften und Bilder kommen von unserer eigenen Website.
             </p>
           </Section>
 
-          <Section title="Eingebettetes Phorest-Buchungsmenü">
+          <Section title="E-Mail und Telefon">
             <p>
-              Im Bereich &bdquo;Leistungen &amp; Preise&ldquo; können Sie das Buchungsmenü von
-              Phorest (www.phorest.com) laden. Es wird erst eingebettet (iframe), wenn Sie auf
-              &bdquo;Menü laden&ldquo; klicken. Dann stellt Ihr Browser eine Verbindung zu Phorest
-              her; dabei werden insbesondere Ihre IP-Adresse sowie Browser- und Geräteinformationen
-              übermittelt. Phorest und eingebundene Drittanbieter können Cookies setzen und Daten
-              auch außerhalb der EU verarbeiten.
+              Wenn Sie uns kontaktieren, verwenden wir Ihre Angaben, um Ihr Anliegen zu bearbeiten
+              (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Unser E-Mail-Postfach betreibt die IONOS SE,
+              Elgendorfer Straße 57, 56410 Montabaur, Deutschland, in unserem Auftrag.
             </p>
             <p>
-              Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, §
-              165 Abs. 3 TKG 2021). Es gelten die Datenschutzbestimmungen von Phorest.
+              Wir löschen die Daten, sobald sie nicht mehr gebraucht werden. Unterlagen mit
+              steuerlicher Bedeutung bewahren wir sieben Jahre auf (§ 132 BAO).
             </p>
           </Section>
 
-          <Section title="Cookies und Analyse">
+          <Section title="Termine und Gutscheine">
             <p>
-              Unsere Website selbst setzt keine Cookies und verwendet keine Analyse- oder
-              Werbedienste. Schriften werden von unserem eigenen Server geladen. Das Phorest-Menü
-              kann nach dem Laden eigene Cookies setzen (siehe oben).
+              Buchungen und Gutscheinkäufe laufen über die Salonsoftware Phorest (nDevor Systems
+              Ltd, 66/67 Great Strand Street, Dublin 1, D01 RW84, Irland, Datenschutz:{" "}
+              <Mail address="gdprdpo@phorest.com" />
+              ). Verarbeitet werden Ihre Angaben wie Name, Kontaktdaten, Termin, Leistung, Gutschein
+              und Zahlung, um den Vertrag abzuwickeln (Art. 6 Abs. 1 lit. b DSGVO) und gesetzliche
+              Pflichten zu erfüllen (lit. c). Ohne die erforderlichen Angaben ist keine Buchung bzw.
+              kein Kauf möglich.
+            </p>
+            <p>
+              Phorest arbeitet für uns als Auftragsverarbeiter und verarbeitet manche Daten auch in
+              eigener Verantwortung. Gehostet wird bei Amazon Web Services. Eine Verarbeitung
+              außerhalb der EU, insbesondere in den USA, ist nicht ausgeschlossen; Auskunft zu den
+              Garantien erhalten Sie auf Anfrage. Zahlungen wickelt der Zahlungsdienstleister Stripe
+              ab, der sie auch auf Betrug prüft und Daten in den USA verarbeiten kann (
+              <ExternalLink href="https://stripe.com/at/privacy">
+                Datenschutz bei Stripe
+              </ExternalLink>
+              ). Wählen Sie eine Zahlung mit Klarna, gelten zusätzlich deren Datenschutzhinweise.
+            </p>
+            <p>
+              Wir speichern Buchungsdaten, solange sie für die Kundenbeziehung gebraucht werden, und
+              Belege sieben Jahre. Mehr dazu:{" "}
+              <ExternalLink href="https://www.phorest.com/privacy/">
+                Datenschutz bei Phorest
+              </ExternalLink>
+              .
             </p>
           </Section>
 
-          <Section title="Hosting und Server-Logfiles">
+          <Section title="Buchungsmenü auf unserer Website">
             <p>
-              Unsere Website wird über Cloudflare als unseren Auftragsverarbeiter (Cloudflare, Inc.,
-              101 Townsend Street, San Francisco, CA 94107, USA) bereitgestellt. Beim Aufruf werden
-              technisch erforderliche Daten wie IP-Adresse, Browsertyp, aufgerufene Seite und
-              Uhrzeit verarbeitet, um die Website sicher auszuliefern (berechtigtes Interesse, Art.
-              6 Abs. 1 lit. f DSGVO). Dabei können Daten auch in den USA verarbeitet werden;
-              Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert und verwendet
-              ergänzend EU-Standardvertragsklauseln.
+              Das Menü von Phorest wird erst geladen, wenn Sie auf &bdquo;Menü laden&ldquo; klicken.
+              Dann erhalten Phorest und die eingebundenen Dienste Stripe (Zahlung), OneTrust
+              (Cookie-Hinweis) und Sentry (Fehlermeldungen) Daten wie Ihre IP-Adresse.
+            </p>
+            <p>
+              Dabei bzw. beim Buchen werden Cookies und ähnliche Speicher genutzt, unter anderem für
+              Ihre Cookie-Auswahl (ein Jahr), die Buchung und die Betrugsabwehr (Stripe, bis zu zwei
+              Jahre). Für Statistik und Marketing fragt Phorest in einem eigenen Cookie-Hinweis nach
+              Ihrer Zustimmung.
+            </p>
+            <p>
+              Rechtsgrundlage für das Laden ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 165
+              Abs. 3 TKG 2021). Sie können sie widerrufen, indem Sie die Seite neu laden und die
+              Cookies in Ihrem Browser löschen. Bereits übermittelte Daten bleiben davon unberührt.
             </p>
           </Section>
 
-          <Section title="Bewertungen und Links zu Google">
+          <Section title="Gezeigte Bewertungen">
             <p>
-              Wir zeigen ausgewählte Bewertungen aus unserem Google-Unternehmensprofil mit Vornamen
-              und Text (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Die Echtheit dieser
-              Bewertungen wird nicht überprüft. Beim Aufruf unserer Website werden dafür keine Daten
-              an Google übermittelt; erst wenn Sie den Link anklicken, gelten die
-              Datenschutzbestimmungen von Google. Wenn Sie die Entfernung Ihrer Bewertung wünschen,
-              schreiben Sie uns bitte.
+              Wir zeigen ausgewählte Bewertungen mit Vornamen und Text. Sie stammen aus unserem
+              Google-Unternehmensprofil und von Treatwell (berechtigtes Interesse an der Darstellung
+              unserer Arbeit, Art. 6 Abs. 1 lit. f DSGVO). Wir zeigen sie, bis wir die Website
+              ändern oder Sie widersprechen. Die Echtheit der Google-Bewertungen wird nicht
+              überprüft. Beim Besuch unserer Website werden keine Daten an Google oder Treatwell
+              übermittelt.
             </p>
           </Section>
 
-          <Section title="Bewertungen von Treatwell">
+          <Section title="Links">
             <p>
-              Wir zeigen ausgewählte Kundenbewertungen von Treatwell mit Vornamen und Text
-              (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Beim Aufruf unserer Website
-              werden dafür keine Daten an Treatwell übermittelt. Wenn Sie die Entfernung Ihrer
-              Bewertung wünschen, schreiben Sie uns bitte.
-            </p>
-          </Section>
-
-          <Section title="Links zu anderen Diensten">
-            <p>
-              Unsere Website verlinkt unter anderem auf Instagram, Facebook und Google. Es sind
-              keine Plugins dieser Anbieter eingebunden. Daten werden erst übermittelt, wenn Sie
-              einen Link anklicken; dann gelten die Datenschutzbestimmungen des jeweiligen
-              Anbieters.
+              Links führen unter anderem zu Phorest, Google Maps, Instagram und Facebook. Erst beim
+              Anklicken werden Daten an den jeweiligen Anbieter übermittelt; dann gelten dessen
+              Datenschutzhinweise.
             </p>
           </Section>
 
           <Section title="Ihre Rechte">
             <p>
-              Ihnen stehen die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der
-              Verarbeitung und Datenübertragbarkeit zu. Eine erteilte Einwilligung können Sie
-              jederzeit mit Wirkung für die Zukunft widerrufen.
+              Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und
+              Datenübertragbarkeit. Eine Einwilligung können Sie jederzeit für die Zukunft
+              widerrufen. Schreiben Sie dafür an <Mail address="office@paulavenc.at" />. Wir selbst
+              treffen keine automatisierten Entscheidungen über Sie.
             </p>
             <p>
-              <strong>Widerspruchsrecht:</strong> Verarbeiten wir Daten auf Grundlage berechtigter
-              Interessen, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
-              widersprechen (Art. 21 DSGVO).
+              <strong>Widerspruchsrecht:</strong> Gegen Verarbeitungen aufgrund berechtigter
+              Interessen können Sie aus Gründen Ihrer besonderen Situation jederzeit widersprechen
+              (Art. 21 DSGVO).
             </p>
             <p>
-              Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht
-              verstößt, können Sie sich bei der Österreichischen Datenschutzbehörde, Barichgasse
-              40–42, 1030 Wien, beschweren.
+              Beschwerden können Sie an die Österreichische Datenschutzbehörde richten, Barichgasse
+              40–42, 1030 Wien, <Mail address="dsb@dsb.gv.at" />.
             </p>
           </Section>
 
