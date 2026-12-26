@@ -8,7 +8,8 @@
 | Header auf HTML, 404, Assets | BESTANDEN | curl auf workers.dev |
 | Konsole, Layout 1440/375/320 px | BESTANDEN | nur erwarteter 404-Eintrag, kein horizontales Scrollen |
 | HTTP->HTTPS, TLS, www auf paulavenc.at | NICHT VERIFIZIERT | erst nach DNS-Umstellung |
-| Datenschutzerklärung/Impressum rechtlich | NICHT VERIFIZIERT | ODR-Link entfernt; juristische Prüfung offen |
+| Datenschutzerklärung technisch/redaktionell | BESTANDEN | neu gefasst, Details docs/datenschutz-pruefung.md |
+| Datenschutzerklärung/Impressum juristisch | NICHT VERIFIZIERT | keine anwaltliche Prüfung |
 
 ## Offen, nicht bestätigt (Stand 26.12.2026)
 - Phorest: AVV mit dem Salon nicht vorliegend; Garantien für Übermittlungen außerhalb des EWR in den gelesenen
