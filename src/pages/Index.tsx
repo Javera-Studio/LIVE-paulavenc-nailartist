@@ -628,7 +628,9 @@ function Booking() {
       <div className="mx-auto max-w-3xl rounded-[2rem] bg-foreground px-8 py-20 text-center text-background shadow-elegant md:px-16">
         <p className="text-xs uppercase tracking-[0.35em] text-rose">Termin</p>
         <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">
-          Bereit für gepflegte, natürliche Nägel?
+          Bereit für gepflegte,
+          <br />
+          natürliche Nägel?
         </h2>
         <div className="mx-auto my-8 h-px w-16 bg-gold" />
         <p className="mx-auto max-w-md text-base font-light text-background/70">
