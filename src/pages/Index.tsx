@@ -634,7 +634,9 @@ function Booking() {
         </h2>
         <div className="mx-auto my-8 h-px w-16 bg-gold" />
         <p className="mx-auto max-w-md text-base font-light text-background/70">
-          Sichere dir jetzt deinen Termin für gepflegte, natürliche Nägel in Wien.
+          Sichere dir jetzt deinen Termin für gepflegte,
+          <br />
+          natürliche Nägel in Wien.
         </p>
         <a
           href={BOOKING_URL}
@@ -722,9 +724,25 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-background/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-2 px-6 py-5 text-xs text-background/50 md:flex-row md:items-center md:px-10">
-          <p>© {year} Paula Venc — Private Nailartist</p>
-          <div className="flex gap-6">
+        <div className="mx-auto grid max-w-7xl justify-items-center gap-2 px-6 py-4 text-xs text-background/50 md:grid-cols-[1fr_auto_1fr] md:items-center md:px-10">
+          <p className="md:justify-self-start">© {year} Paula Venc — Private Nailartist</p>
+          <a
+            href="https://javera-studio.at"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex justify-self-center whitespace-nowrap items-center gap-1.5 text-[10px] tracking-[0.2em] text-background/30 transition-all duration-500 hover:text-background/55 uppercase"
+            style={{ fontWeight: 300, letterSpacing: "0.18em" }}
+          >
+            <span>Webdesign by</span>
+            <img
+              src={javeraLogo}
+              alt="JAVERA STUDIO"
+              className="h-3.5 w-3.5 rounded-full opacity-40 transition-opacity duration-500 group-hover:opacity-70"
+              style={{ display: "inline-block", verticalAlign: "middle" }}
+            />
+            <span>JAVERA STUDIO</span>
+          </a>
+          <div className="flex gap-6 md:justify-self-end">
             <Link to="/impressum" className="transition hover:text-rose">
               Impressum
             </Link>
@@ -733,24 +751,6 @@ function Footer() {
             </Link>
           </div>
         </div>
-      </div>
-      <div className="pb-5 pt-1 text-center">
-        <a
-          href="https://javera-studio.at"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group inline-flex items-center gap-1.5 text-[10px] tracking-[0.2em] text-background/30 transition-all duration-500 hover:text-background/55 uppercase"
-          style={{ fontWeight: 300, letterSpacing: "0.18em" }}
-        >
-          <span>Webdesign by</span>
-          <img
-            src={javeraLogo}
-            alt="JAVERA STUDIO"
-            className="h-3.5 w-3.5 rounded-full opacity-40 transition-opacity duration-500 group-hover:opacity-70"
-            style={{ display: "inline-block", verticalAlign: "middle" }}
-          />
-          <span>JAVERA STUDIO</span>
-        </a>
       </div>
     </footer>
   );
