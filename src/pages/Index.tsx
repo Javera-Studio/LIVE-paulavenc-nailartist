@@ -704,7 +704,7 @@ function Footer() {
               </svg>
             </a>
             <a
-              href="https://www.facebook.com/Paula-Venc-Private-Nailartist"
+              href="https://www.facebook.com/share/1C6syVXeer/?mibextid=wwXIfr"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
