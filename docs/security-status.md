@@ -15,4 +15,4 @@
 - Phorest: AVV mit dem Salon nicht vorliegend; Garantien für Übermittlungen außerhalb des EWR in den gelesenen
   Quellen (phorest.com/privacy, /termsandconditions) nicht genannt; Cookies der Buchungsseite nicht dokumentiert.
 - AStG § 19: Gesetzeswortlaut nicht im Original geprüft.
-- Gewerbebehörde "Bezirksamt des I. Bezirkes": Bezeichnung nicht geprüft.
+- Gewerbebehörde: Bezeichnung laut wien.gv.at/kontakt/mba0108 korrigiert (1. und 8. Bezirk).
