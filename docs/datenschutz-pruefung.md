@@ -42,3 +42,15 @@ Technische und redaktionelle Prüfung, **keine anwaltliche Rechtsprüfung**.
 - Cloudflare-Zone: Web Analytics, Rocket Loader, Email Obfuscation, Bot Fight Mode aus; danach Cookies und
   Anfragen auf paulavenc.at erneut messen.
 - Kein noindex auf paulavenc.at.
+
+## Nachprüfung Ich-Form (26.12.2026)
+Belegt aus den Antworten, die das Phorest-Menü selbst lädt: payment_provider STRIPE_PHOREST_PAY,
+Online-Gutscheine aktiviert, Stornofrist 24 Stunden. Sentry wurde nur auf der Buchungsseite gemessen.
+
+## Offene rechtliche Fragen (zusätzlich zur Liste oben)
+- Klarna und Online-Anzahlungen: aus der Konfiguration nicht erkennbar (Paula im Phorest-Konto prüfen).
+- Rechtsgrundlage "Einwilligung durch Klick" deckt auch technisch nötige Cookies der Buchung ab: juristisch prüfen.
+- Widerruf: Cookie-Auswahl im Phorest-Banner nachträglich änderbar? Nicht geprüft.
+- Löschkriterium für Buchungsdaten in der Erklärung muss zur Phorest-Einstellung passen.
+- Drittlandgarantien Phorest: in der Erklärung nicht benannt, weil unbelegt (Art. 13 Abs. 1 lit. f DSGVO).
+- Impressum, Verbraucherschlichtung, verwendet noch "wir".
