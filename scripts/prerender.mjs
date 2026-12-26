@@ -10,18 +10,18 @@ const template = readFileSync("dist/index.html", "utf8");
 const pages = {
   "impressum.html": {
     path: "/impressum",
-    title: "Impressum — Paula Venc Private Nailartist Wien",
+    title: "Impressum – Paula Venc Private Nailartist Wien",
     description:
       "Impressum und Unternehmensangaben von Paula Venc, Private Nailartist in 1010 Wien.",
   },
   "datenschutz.html": {
     path: "/datenschutz",
-    title: "Datenschutzerklärung — Paula Venc Private Nailartist Wien",
+    title: "Datenschutzerklärung – Paula Venc Private Nailartist Wien",
     description:
       "Wie paulavenc.at personenbezogene Daten verarbeitet und welche Dienste genutzt werden.",
   },
   "404.html": {
-    title: "Seite nicht gefunden — Paula Venc Private Nailartist Wien",
+    title: "Seite nicht gefunden – Paula Venc Private Nailartist Wien",
     description: "Diese Seite gibt es nicht.",
   },
 };

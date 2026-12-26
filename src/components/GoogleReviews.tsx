@@ -28,7 +28,7 @@ export default function GoogleReviews() {
               “{review.text}”
             </blockquote>
             <figcaption className="mt-4 text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
-              — {review.name} · Google
+              – {review.name} · Google
             </figcaption>
           </figure>
         ))}

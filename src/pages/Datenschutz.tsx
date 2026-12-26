@@ -12,7 +12,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 export default function DatenschutzPage() {
   useEffect(() => {
-    document.title = "Datenschutzerklärung — Paula Venc Private Nailartist Wien";
+    document.title = "Datenschutzerklärung – Paula Venc Private Nailartist Wien";
   }, []);
   return (
     <main className="min-h-screen bg-background">

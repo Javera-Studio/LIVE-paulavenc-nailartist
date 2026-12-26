@@ -196,7 +196,7 @@ function Hero() {
 
 function USP() {
   const items = [
-    { t: "Private Atmosphäre", d: "Keine andere Kundin gleichzeitig — du hast den Raum für dich." },
+    { t: "Private Atmosphäre", d: "Keine andere Kundin gleichzeitig – du hast den Raum für dich." },
     {
       t: "Präzise & sauber",
       d: "Russian Manicure mit höchster Genauigkeit und sterilen Werkzeugen.",
@@ -207,7 +207,7 @@ function USP() {
     },
     {
       t: "Über 650 Kundinnen",
-      d: "Vertrauen aus Jahren Erfahrung — viele kommen seit dem ersten Termin wieder.",
+      d: "Vertrauen aus Jahren Erfahrung – viele kommen seit dem ersten Termin wieder.",
     },
   ];
   return (
@@ -285,7 +285,7 @@ function Trust() {
                 “{t.text}”
               </blockquote>
               <figcaption className="mt-4 text-[11px] uppercase tracking-[0.25em] text-muted-foreground">
-                — {t.name}
+                – {t.name}
               </figcaption>
             </figure>
           ))}
@@ -328,7 +328,7 @@ function Services() {
             <div className="gold-divider my-6" />
             <p className="text-sm font-light leading-relaxed text-muted-foreground">
               Damit du deine Wunschlänge ganz einfach bestimmen kannst, orientiere dich an unserer
-              Übersicht — gemessen ab der Fingerkuppe.
+              Übersicht – gemessen ab der Fingerkuppe.
             </p>
             <ul className="mt-6 space-y-2 text-sm font-light text-foreground/80">
               <li>
@@ -647,7 +647,7 @@ function Booking() {
           Jetzt Termin sichern
         </a>
         <p className="mt-5 text-xs uppercase tracking-[0.3em] text-background/50">
-          Wien 1010 — Nähe Schwarzenbergplatz
+          Wien 1010 – Nähe Schwarzenbergplatz
         </p>
       </div>
     </section>
@@ -725,7 +725,7 @@ function Footer() {
       </div>
       <div className="border-t border-background/10">
         <div className="mx-auto grid max-w-7xl justify-items-center gap-2 px-6 py-4 text-xs text-background/50 md:grid-cols-[1fr_auto_1fr] md:items-center md:px-10">
-          <p className="md:justify-self-start">© {year} Paula Venc — Private Nailartist</p>
+          <p className="md:justify-self-start">© {year} Paula Venc – Private Nailartist</p>
           <a
             href="https://javera-studio.at"
             target="_blank"

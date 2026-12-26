@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export default function ImpressumPage() {
   useEffect(() => {
-    document.title = "Impressum — Paula Venc Private Nailartist Wien";
+    document.title = "Impressum – Paula Venc Private Nailartist Wien";
   }, []);
 
   return (
