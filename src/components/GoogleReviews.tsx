@@ -34,7 +34,7 @@ export default function GoogleReviews() {
         ))}
       </div>
       <p className="mt-6 text-xs font-light text-muted-foreground">
-        Ausgewählte Bewertungen von Google. Ihre Echtheit wurde nicht überprüft.
+        Quelle: Google · Keine eigene Verifizierung der Bewertungen
       </p>
       <a
         href={GOOGLE_PROFILE_URL}
